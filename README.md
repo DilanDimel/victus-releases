@@ -5,8 +5,8 @@
 <h1 align="center">Victus</h1>
 
 <p align="center">
-  A fast, light Windows browser that feels at home on Windows 11.<br>
-  Workspaces, split view, a built-in ad blocker, private Tor windows and watch-together, in one app.
+  A fast, quiet browser made for Windows.<br>
+  Four designs, a built-in ad blocker, split view, private Tor windows and watch-together, in one app.
 </p>
 
 <p align="center">
@@ -15,21 +15,18 @@
   <a href="../../issues/new/choose">Report a bug</a>
 </p>
 
-<p align="center">
-  <img src="docs/main.png" alt="Victus with several tabs open in the Galaxy look" width="900">
-</p>
 
 ## Why Victus
 
 - **Fast and light.** In our own tests against two popular Chromium browsers, Victus loaded revisited pages about a third faster and used the least memory with 8 tabs open.
 - **Works with everything.** Built on Microsoft Edge WebView2, so every site, video and call that works in Chrome works here.
-- **Looks like Windows 11.** Three looks (Bloom, Galaxy wave, Mica), a full accent palette, light and dark, tabs on top or on the side.
+- **Looks the way you like.** Four designs (Victus, Galaxy, Windows 11 and Studio), each with its own wallpapers, colors drawn from the Galaxy S26 and Windows 11, light and dark, and tabs on top, on the side or in one line.
 
 ## Features
 
 | | |
 |---|---|
-| **Workspaces** | Several profiles side by side in one window, each with its own sign-ins. |
+| **Workspaces** | Optional. Turn them on to keep groups of tabs apart, each with its own sign-ins. |
 | **Split view** | Drag a tab to the side to see two pages at once, or open a side panel. |
 | **Ad blocker** | Built in and fast. YouTube ads are blocked or skipped silently. |
 | **Private windows** | Run through Tor, leave no traces, and wipe on close. |
@@ -39,14 +36,7 @@
 | **Extensions** | Install Chrome extensions straight from the Chrome Web Store. |
 | **AI control** | Optional and off by default. Let an AI app on your PC browse for you, with your approval for anything that buys, sends, posts or deletes. |
 
-<p align="center">
-  <img src="docs/split.png" alt="Split view with two pages side by side" width="440">
-  <img src="docs/settings.png" alt="Settings page" width="440">
-</p>
-<p align="center">
-  <img src="docs/setup.png" alt="First-run setup" width="440">
-  <img src="docs/private.png" alt="Private Tor window" width="440">
-</p>
+_New screenshots are coming with the redesigned look._
 
 ## Install
 
@@ -76,6 +66,11 @@ Victus is free. If it helps you, you can buy the developer a coffee on [Ko-fi](h
 
 Found a bug or have an idea? [Open an issue](../../issues/new/choose). For security problems, see [SECURITY.md](SECURITY.md).
 
+## License
+
+Victus is free to use, but it isn't open source. You can't copy, change, resell or re-upload it. See [LICENSE.md](LICENSE.md).
+
 ---
 
 This repository holds Victus's installer and updates. The source code is private.
+Copyright (c) 2026 DilanDimel. All rights reserved.
