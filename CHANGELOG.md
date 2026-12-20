@@ -1,8 +1,8 @@
 # What's new
 
-## 1.0.0
+## 0.10.0
 
-The first public release.
+The first public preview.
 
 - New installer, first-run setup, automatic updates, Reset Victus and a clean uninstall.
 - Workspaces, split view and side panel, docked DevTools, full right-click menus.
